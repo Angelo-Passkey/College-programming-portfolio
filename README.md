@@ -1,5 +1,3 @@
-# College-programming-portfolio
-Simple Portfolio
 # College Programming Portfolio
 
 **Angelo Dean M. Pascual**  
